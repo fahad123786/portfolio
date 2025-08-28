@@ -24,7 +24,7 @@ const About = () => {
             </div>
             <div className={styles.profilePic}>
               <div>
-                <Image src="/bscs.jpg" alt="profile pic" fill />
+                <Image src="/picture.png" alt="profile pic" fill />
               </div>
             </div>
           </div>
