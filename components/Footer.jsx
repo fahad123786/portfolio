@@ -80,29 +80,29 @@ const Footer = () => {
 
             <div className={styles.footer}>
               <a
-                href="mailto:connect.tehseenkhan@gmail.com?subject=Hello%20Tehseen&body=Hire%20me"
+                href="mailto:sheikhufahad786@gmail.com?subject=Hello%20Fahad&body=Hire%20me"
                 className={styles.mailLink}
               >
                 <div className={styles.mailImg}>
                   <Image src="/email.png" alt="Email me" fill />
                 </div>
-                <span>connect.tehseenkhan@gmail.com</span>
+                <span>sheikhufahad786@gmail.com</span>
               </a>
 
-              <p>Copyright &copy; 2023</p>
+              <p>Copyright &copy; 2025</p>
 
               <span className={styles.links}>
                 <div className={styles.icons}>
-                  <a href="https://github.com/MdTehseenKhan" target="_blank" title="GitHub Profile">
+                  <a href="https://github.com/fahad123786" target="_blank" title="GitHub Profile">
                     <BsGithub className={styles.icon} />
                   </a>
-                  <a href="https://linkedin.com/in/md-tehseen-khan" target="_blank" title="LinkedIn Profile">
+                  <a href="https://linkedin.com/in/fahad-sohail-96581b279" target="_blank" title="LinkedIn Profile">
                     <BsLinkedin className={styles.icon} />
                   </a>
-                  <a href="https://wa.me/+923171169594" target="_blank" title="WhatsApp">
+                  <a href="https://wa.me/+923267180777" target="_blank" title="WhatsApp">
                     <BsWhatsapp className={styles.icon} />
                   </a>
-                  <a href="/(Resume)-MdTehseenKhan-MERN.pdf" title="Download CV" target="_blank" download>
+                  <a href="/Fahad_Sohail_CV.pdf" title="Download CV" target="_blank" download>
                     <MdDownload className={styles.icon} />
                   </a>
                 </div>

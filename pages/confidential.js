@@ -4,7 +4,7 @@ export default function Confidential() {
   return (
     <>
       <Head>
-        <title>Tehseen | MERN Stack Dev - Confidential</title>
+        <title>Fahad | MERN Stack Dev</title>
       </Head>
 
       <div

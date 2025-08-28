@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Tehseen | MERN Stack Dev - Portfolio</title>
+        <title>Fahad | MERN Stack Dev</title>
       </Head>
 
       <main className="relative w-full overflow-x-hidden bg-[#151315]">

@@ -20,10 +20,10 @@
   @apply text-5xl text-center drop-shadow-lg md:text-left font-black tracking-wide mb-5 text-white;
 }
 .typewriter {
-  @apply text-purple-600 drop-shadow-lg lg:text-6xl h-28 md:h-16;
+  @apply text-blue-600 drop-shadow-lg lg:text-6xl h-28 md:h-16;
 }
 .details {
-  @apply text-gray-400 md:text-lg text-justify leading-normal md:mr-16;
+  @apply text-gray-400 md:text-lg font-bold text-justify leading-normal md:mr-16;
 }
 
 .connect {

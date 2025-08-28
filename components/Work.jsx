@@ -30,9 +30,7 @@ const Work = () => {
                     View Demo
                   </a>
 
-                  <a href={codeLink} target="_blank" title="Code">
-                    <BsGithub className={styles.github} />
-                  </a>
+                
                 </div>
               </div>
             </div>

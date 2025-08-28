@@ -2,7 +2,7 @@ import Image from "next/image"
 import { Typewriter } from "react-simple-typewriter"
 import { HiOutlineArrowCircleRight } from "react-icons/hi"
 
-const words = ["ReactJS Developer", "NextJS Developer", "MERN Stack Dev", "Express APIs Dev"]
+const words = ["ReactJS Developer", "NodeJS Developer", "MERN Stack Dev", "Express APIs Dev", "Full Stack Dev"]
 
 import styles from "@/styles/Banner.module.css"
 
@@ -16,12 +16,9 @@ const Banner = ({ setActive }) => {
           </div>
 
           <div className={styles.content}>
-            <div>
-              <span className={styles.tagline}>Assalam-o-alaikum</span>
-            </div>
 
             <div className={styles.title}>
-              I am Tehseen
+              I am Fahad
               <br />
               <div className={styles.typewriter}>
                 <Typewriter words={words} loop={0} cursor />
@@ -29,10 +26,12 @@ const Banner = ({ setActive }) => {
             </div>
 
             <p className={styles.details}>
-              A Hardworking and passionate developer who loves to build challenging apps • Undergraduate student of
-              Software Engineering at Department of Computer Science (UBIT), University of Karachi • Born and raised in
-              the "City of Lights", Karachi (Pakistan) • Have been learning Web Technologies from past 3+ years • Eager
-              to contribute in a team.
+              A passionate and hardworking developer with a strong interest in building challenging applications. 
+              Currently pursuing a degree in Computer Science at "The Islamia University of Bahawalpur".
+               Born and raised in Mailsi, Pakistan. Learning web technologies for over 1 year and eager to 
+               contribute in collaborative team environments.
+
+
             </p>
 
             <div className={styles.connect}>
